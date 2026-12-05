@@ -1,15 +1,85 @@
 {
  "meta": {
-  "lastRunAt": "2026-12-04T15:09:05Z",
+  "lastRunAt": "2026-12-05T15:30:00Z",
   "sources": {
+   "Indeed": false,
    "Google": true,
-   "Guichet-Emplois": true,
-   "Indeed": true
+   "Guichet-Emplois": true
   },
-  "newCount": 45,
-  "total": 1630
+  "newCount": 5,
+  "total": 1635
  },
  "jobs": [
+  {
+   "title": "Analyste financier senior",
+   "company": "AIM Solder",
+   "city": "Montréal-Est",
+   "jobType": "Temps plein",
+   "category": "analyste",
+   "lang": "fr",
+   "source": "Google",
+   "via": "ZipRecruiter",
+   "posted": "il y a 2 jours",
+   "url": "https://www.google.com/search?ibp=htl;jobs&q=emplois+analyste+financier+Montr%C3%A9al+3+derniers+jours&htidocid=pSo2hbpamDkm7djXAAAAAA%3D%3D&hl=fr-CA&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_-Oaw8hl45iXmFNZXJKqkJaZl5iXnJlapFCcmpeZX3RowaOGyQpBqckZqUVArJCinppbkJOfqVBcWqTgnp-fnpMqZZ1RUlJQbKWvX1yco5deXJJYkpmsl5yfq5-fl5qUX6GflZ9UDCLiizMSi1ILchJLUuONTA0q9Ary0rXkHT19FYLzc1KAVh5eoOCbn1dSdHhlYo6ua3GJjkKgMwA0DSr-nwAAAA&shmds=v1_Ac3VAozcogjz_tr1dHDQiH_wnSxIOIey_hhrUdsouxI8IIFqog&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=emplois+analyste+financier+Montr%C3%A9al+3+derniers+jours&htidocid=pSo2hbpamDkm7djXAAAAAA%3D%3D",
+   "foundAt": "2026-12-05T15:30:00Z"
+  },
+  {
+   "title": "Technicien(ne) comptable",
+   "company": "Équipements ART",
+   "city": "Saguenay",
+   "salary": "28 $ à 38 $ de l'heure",
+   "jobType": "Temps partiel",
+   "category": "tech",
+   "lang": "fr",
+   "source": "Google",
+   "via": "Jobillico",
+   "posted": "il y a 3 jours",
+   "url": "https://www.google.com/search?ibp=htl;jobs&q=emplois+comptable+Saguenay+3+derniers+jours&htidocid=ogMr7Hn9pjrXk64OAAAAAA%3D%3D&hl=fr-CA&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMqw7CMBRAg90noK7jEbISEgxTBIFmzC9duelK2tuy2yXDYdFYxL6F_QlfwhDnmJOc5D1JsgJVTUYZpDnhApR3IcrK4qf_Pl6QjxWbEbjM0AXrDXDbwNF7bXGa1TEG3gnBbFPNUUaj0vEgPGHlO3H1Ff9Vci0bDFZGLDfbdZcG0ksYnrfWBHRIkWGfFzD0cJa6RZL3FZwOP_1NP_qfAAAA&shmds=v1_Ac3VAozkyXTD1UZOgJ41LrKcDEErRUVKiITJyer_peMuTxkSWw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=emplois+comptable+Saguenay+3+derniers+jours&htidocid=ogMr7Hn9pjrXk64OAAAAAA%3D%3D",
+   "foundAt": "2026-12-05T15:30:00Z"
+  },
+  {
+   "title": "Remote CPA Accounting Manager — Lead Client Engagements",
+   "company": "Next Level Group",
+   "city": "Montréal",
+   "jobType": "Temps plein",
+   "telework": "télétravail",
+   "category": "cpa",
+   "lang": "en",
+   "source": "Google",
+   "via": "Recruit.net",
+   "posted": "il y a 3 jours",
+   "url": "https://www.google.com/search?ibp=htl;jobs&q=emplois+accountant+Montreal+3+derniers+jours&htidocid=KAX3QZCEin6T3QMbAAAAAA%3D%3D&hl=fr-CA&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWNMQrCQBBFsfUIVmMliCQi2GgVgqRR0dSCbDbDJrLZWXYnkjJ30APYegkLc5OcxFj8x-M1f_wZjS8pVsQI8SmCSEqqDZdGwUEYodBB3z5hjyKHWJdoGHZGDb0a1H9fffuAFGWBbhjkM6ysphJ87SAhUhon24LZ-k0Yeq8D5VlwKQNJVUgGM2rCG2X-j6svhEOrBeN1tV42gTVqPj1iw8P7HTUkjmoL3QsOZNh1b6EXcI5_79dIosEAAAA&shmds=v1_Ac3VAoxFq-nTmICbBAPjsH9sXyI0ht0ZodnX33ScEE_elJbZfA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=emplois+accountant+Montreal+3+derniers+jours&htidocid=KAX3QZCEin6T3QMbAAAAAA%3D%3D",
+   "foundAt": "2026-12-05T15:30:00Z"
+  },
+  {
+   "title": "Contrôleur financier - 115K à 130K - Québec- Mode Hybride - L'Ancienne-Lorette",
+   "company": "Randstad",
+   "city": "Québec",
+   "salary": "115 k $ à 130 k $ par an",
+   "jobType": "Temps plein",
+   "telework": "hybride",
+   "category": "analyste",
+   "lang": "fr",
+   "source": "Google",
+   "via": "Talent.com",
+   "posted": "il y a 3 jours",
+   "url": "https://www.google.com/search?ibp=htl;jobs&q=emplois+comptable+Qu%C3%A9bec+3+derniers+jours&htidocid=kjJXPJglFZxcGWk3AAAAAA%3D%3D&hl=fr-CA&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_y2OMQrCQBREsc0FBKvfCWISo6TRSlIoqIVeQDabb7Ky7g-7X9DOO3gBW3tPYFpP4UncgMXMMMVjJvh0As7IsG1eGs8WDsoIIxVaCCFJ0hU0D0gmo5Wv23PzzFGGsKECYXnNrfIZwro_bwljMFyTRWZ8P763O-xQVmi9oOjjqdakwPmFBVGpsTermGs3jWPndFQ6FqxkJOkUk8GcLvGRctfa3lXCYq0F436cji5RbcpBdydM4Zmivff_NYRt9gMfSJuSzwAAAA&shmds=v1_Ac3VAowXAy1PJiwj1-_H5pu9V8_poTqSTxRD81gKHlKrTFwiPA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=emplois+comptable+Qu%C3%A9bec+3+derniers+jours&htidocid=kjJXPJglFZxcGWk3AAAAAA%3D%3D",
+   "foundAt": "2026-12-05T15:30:00Z"
+  },
+  {
+   "title": "Contrôleur comptable et budgétaire",
+   "company": "Thorens Inc.",
+   "city": "Québec",
+   "salary": "90 k $ à 120 k $ par an",
+   "jobType": "Temps plein",
+   "category": "analyste",
+   "lang": "fr",
+   "source": "Google",
+   "via": "Learn4Good",
+   "posted": "il y a 3 jours",
+   "url": "https://www.google.com/search?ibp=htl;jobs&q=emplois+comptable+Qu%C3%A9bec+3+derniers+jours&htidocid=fyuqOhYrVZz7UAX7AAAAAA%3D%3D&hl=fr-CA&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMMQrCMBRAce0RdPmbIJKK4KJjh-JYcS9J_CSVND8kv9DRO3iBglN3T2Bv4kmsw3vbe9lrkZUFeY7T22EXQVMbWCqHgAyqu5lpZNlE_AzfxxMuqC3GGbitsQ2OGkhzVBIZh8uTZQ7pmOcpOWESS260mIc5eVTU53dS6a86WRkxOMlY7w-7XgRvNqurpYg-wdlrAdMAVTeNCvUWquIHImpx6KYAAAA&shmds=v1_Ac3VAoxzGzWKH2f9zgky9P9XKZoVx-KtEsdK46_iNTK9S-flsg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=emplois+comptable+Qu%C3%A9bec+3+derniers+jours&htidocid=fyuqOhYrVZz7UAX7AAAAAA%3D%3D",
+   "foundAt": "2026-12-05T15:30:00Z"
+  },
   {
    "title": "Comptable junior (4118)",
    "company": "Artemis",
